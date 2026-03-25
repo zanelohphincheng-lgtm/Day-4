@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medium Attribute</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        input[type="text"]{
+            border: 1px solid blue;
+        }
+        input[type="email"]{
+            border: 1px solid green;
+        }
+        a[href*="example"]{
+            color: red;
+        }
+        [placeholder$="password"]{
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <h1>Attribute Selector Example</h1>
+    <h2>Form Input</h2>
+    <input type="text" placeholder="Enter your name">
+    <br/>
+    <input type="email" placeholder="Enter your email">
+    <br/>
+    <input type="password" placeholder="Create password">
+    <br/>
+    <h2>Links</h2>
+    <a href="https://example.com">Example.com (has "example" in href, so red)</a>
+    <br/>
+    <a href="https://text.com">Test.com (normal styling)</a>
+    <br/>
+    <a href="https://example.org/page">Example.org page (has "example" in href, so red)</a>
+</body>
+</html>
